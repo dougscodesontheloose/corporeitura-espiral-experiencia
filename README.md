@@ -30,3 +30,9 @@ Este projeto baseia-se na dissertação de Mestrado:
 > "A espiral vai se constituindo a cada nova experiência no instante-já da existência [...] tudo retorna para amadurecer a própria leitura da obra."
 
 📄 **[Acesse o trabalho completo (PDF)](https://repositorio.utfpr.edu.br/jspui/bitstream/1/35137/1/corporeituradancaliteraturaclarice.pdf)**
+
+## Licença e direitos de terceiros
+
+A implementação de software original deste repositório está disponibilizada sob a [MIT License](LICENSE). A licença se aplica apenas ao código cujo licenciamento compete ao titular deste repositório. **Não** altera os direitos autorais da dissertação de Bruna de Paula Moura da Silva, dos textos e obras de Clarice Lispector e Leda Maria Martins, de citações, imagens, nem de materiais de terceiros. A referência acadêmica acima atribui a fonte conceitual, mas não substitui eventuais autorizações para reprodução ou adaptação de materiais protegidos.
+
+Antes de redistribuir conteúdos acadêmicos ou artísticos incorporados à aplicação, verifique suas condições específicas de uso.
